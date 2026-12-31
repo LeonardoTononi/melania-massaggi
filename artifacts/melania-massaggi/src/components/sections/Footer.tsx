@@ -64,6 +64,11 @@ export function Footer() {
             © {new Date().getFullYear()} {t("footer.copyright")}
           </p>
           <p>{t("footer.rights")}</p>
+          <p>
+            <a href="https://www.leonardotononi.com" target="_blank" rel="noopener noreferrer" className={contactLinkClass}>
+              Made in Italy by leonardotononi.com
+            </a>
+          </p>
         </div>
       </div>
     </footer>
